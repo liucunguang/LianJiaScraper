@@ -120,7 +120,7 @@
     <script>
         async function fetchData(province = '北京') {
             try {
-                const response = await fetch(`http://localhost:8080/api/house/json/${province}`);
+                const response = await fetch(`http://localhost:8081/api/house/json/${province}`);
                 if (!response.ok) {
                     throw new Error(`HTTP error! status: ${response.status}`);
                 }

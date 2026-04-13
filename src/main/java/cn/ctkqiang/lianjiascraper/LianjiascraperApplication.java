@@ -103,7 +103,7 @@ public class LianjiascraperApplication implements WebMvcConfigurer {
 	@Bean
 	public WebServerFactoryCustomizer<ConfigurableServletWebServerFactory> webServerFactoryCustomizer() {
 		return factory -> {
-			factory.setPort(8080);
+			factory.setPort(8081);
 			factory.setContextPath("");
 		};
 	}
@@ -118,14 +118,14 @@ public class LianjiascraperApplication implements WebMvcConfigurer {
 	public CommandLineRunner commandLineRunner() {
 		return args -> {
 			logger.info("应用程序启动成功！");
-			logger.info("网页界面: http://localhost:8080/\n");
+			logger.info("网页界面: http://localhost:8081/\n");
 			logger.info("API接口列表:");
-			logger.info("- 测试接口: http://localhost:8080/api/test");
-			logger.info("- 房源列表: http://localhost:8080/api/house");
-			logger.info("- JSON数据: http://localhost:8080/api/house/json/{province}");
-			logger.info("- 数据可视化: http://localhost:8080/api/show");
-			logger.info("- 导出CSV: http://localhost:8080/api/house/export/csv");
-			logger.info("- 导出Excel: http://localhost:8080/api/house/export/excel");
+			logger.info("- 测试接口: http://localhost:8081/api/test");
+			logger.info("- 房源列表: http://localhost:8081/api/house");
+			logger.info("- JSON数据: http://localhost:8081/api/house/json/{province}");
+			logger.info("- 数据可视化: http://localhost:8081/api/show");
+			logger.info("- 导出CSV: http://localhost:8081/api/house/export/csv");
+			logger.info("- 导出Excel: http://localhost:8081/api/house/export/excel");
 		};
 	}
 }
